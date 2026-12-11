@@ -4,7 +4,7 @@ const searchInput = document.getElementById('searchInput');
 const resultCount = document.getElementById('resultCount');
 const emptyState = document.getElementById('emptyState');
 const dialog = document.getElementById('bioDialog');
-const categories = ['All', 'Science', 'Leadership', 'Arts', 'Activism', 'Sports', 'Literature'];
+const categories = ['All', 'Resistance & Rights', 'Science', 'Leadership', 'Arts', 'Activism', 'Sports', 'Literature'];
 const tones = ['#9b6d5d','#6f817b','#b78c75','#7b6b83','#8b7864','#71818a','#a87967','#6d7568'];
 let activeCategory = 'All';
 let visibleWomen = [...women];
@@ -28,6 +28,43 @@ categories.forEach(category => {
 function initials(name) {
   return name.split(/\s+/).filter(Boolean).slice(0,2).map(part => part[0]).join('').toUpperCase();
 }
+const portraitCache = new Map();
+const portraitObserver = ('IntersectionObserver' in window)
+  ? new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          portraitObserver.unobserve(entry.target);
+          loadPortrait(entry.target.dataset.name, entry.target);
+        }
+      });
+    }, { rootMargin: '180px' })
+  : null;
+async function loadPortrait(name, img) {
+  if (!img) return;
+  try {
+    let summary = portraitCache.get(name);
+    if (!summary) {
+      const searchUrl = `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent('"' + name + '"')}&srlimit=1&format=json&origin=*`;
+      const searchResponse = await fetch(searchUrl);
+      if (!searchResponse.ok) throw new Error('Wikipedia search unavailable');
+      const searchData = await searchResponse.json();
+      const title = searchData.query?.search?.[0]?.title || name;
+      const summaryUrl = `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title.replaceAll(' ', '_'))}`;
+      const summaryResponse = await fetch(summaryUrl);
+      if (!summaryResponse.ok) throw new Error('Biography image unavailable');
+      summary = await summaryResponse.json();
+      portraitCache.set(name, summary);
+    }
+    const photoUrl = summary.originalimage?.source || summary.thumbnail?.source;
+    if (photoUrl && img.isConnected) {
+      img.src = photoUrl;
+      img.hidden = false;
+      img.closest('.card-art')?.classList.add('has-photo');
+    }
+  } catch (error) {
+    // Keep the initials artwork when a public portrait is unavailable.
+  }
+}
 function render() {
   const term = searchInput.value.trim().toLowerCase();
   visibleWomen = women.filter(w => {
@@ -44,7 +81,11 @@ function render() {
     card.setAttribute('role','button');
     card.setAttribute('aria-label', `Read biography of ${woman.name}`);
     const tone = tones[originalIndex % tones.length];
-    card.innerHTML = `<div class="card-art" style="--tone:${tone};--tilt:${(originalIndex%5-2)*3}deg"><span class="card-index">${String(originalIndex+1).padStart(3,'0')}</span><span class="card-initials">${initials(woman.name)}</span><span class="card-category">${woman.category}</span></div><div class="card-info"><h3>${woman.name}</h3><p>${woman.role} · ${woman.origin}</p><div class="card-bottom"><span>${woman.years}</span><span>READ STORY ↗</span></div></div>`;
+    card.innerHTML = `<div class="card-art" style="--tone:${tone};--tilt:${(originalIndex%5-2)*3}deg"><span class="card-index">${String(originalIndex+1).padStart(3,'0')}</span><span class="card-initials">${initials(woman.name)}</span><img class="card-photo" alt="Portrait of ${woman.name}" loading="lazy" hidden><span class="card-category">${woman.category}</span></div><div class="card-info"><h3>${woman.name}</h3><p>${woman.role} · ${woman.origin}</p><div class="card-bottom"><span>${woman.years}</span><span>READ STORY ↗</span></div></div>`;
+    const photo = card.querySelector('.card-photo');
+    photo.dataset.name = woman.name;
+    if (portraitObserver) portraitObserver.observe(photo);
+    else loadPortrait(woman.name, photo);
     card.addEventListener('click', () => openBio(woman));
     card.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openBio(woman); }});
     grid.appendChild(card);
@@ -60,6 +101,18 @@ function openBio(woman) {
   document.getElementById('dialogMeta').textContent = `${woman.origin}  |  ${woman.years}`;
   document.getElementById('dialogRole').textContent = woman.role;
   document.getElementById('dialogBio').textContent = woman.bio;
+  const dialogPhoto = document.getElementById('dialogPhoto');
+  const dialogCredit = document.getElementById('photoCredit');
+  dialogPhoto.hidden = true;
+  dialogCredit.hidden = true;
+  loadPortrait(woman.name, dialogPhoto).then(() => {
+    const cached = portraitCache.get(woman.name);
+    const page = cached?.content_urls?.desktop?.page;
+    if (page && dialogPhoto.src) {
+      dialogCredit.href = page;
+      dialogCredit.hidden = false;
+    }
+  });
   dialog.showModal();
 }
 document.getElementById('dialogClose').addEventListener('click', () => dialog.close());

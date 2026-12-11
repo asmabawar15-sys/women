@@ -862,5 +862,905 @@ const women = [
     "years": "1993–",
     "role": "Gymnast",
     "bio": "Made history as the first Indian woman gymnast to compete at the Olympics and helped bring wider attention to gymnastics in India."
+  },
+  {
+    "name": "Leila Khaled",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1944–",
+    "role": "Palestinian political activist",
+    "bio": "A prominent figure in the Palestinian national movement whose memoir and public work have kept attention on displacement, self-determination, and Palestinian political history.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Hanan Ashrawi",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1946–",
+    "role": "Scholar and political leader",
+    "bio": "A scholar, legislator, and longtime Palestinian spokesperson who has advocated for Palestinian rights and participated in peace negotiations.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Khalida Jarrar",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1963–",
+    "role": "Politician and human rights advocate",
+    "bio": "A Palestinian legislator and advocate whose work has focused on prisoners’ rights, women’s rights, and political representation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Shadia Abu Ghazaleh",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1949–1968",
+    "role": "Teacher and political activist",
+    "bio": "An early Palestinian woman activist remembered for her involvement in the Palestinian national movement and for challenging the limited roles available to women.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Fadwa Tuqan",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1917–2003",
+    "role": "Poet",
+    "bio": "Known as the poet of Palestine, she wrote about personal freedom, national identity, and life under occupation in work that became central to modern Palestinian literature.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Sahar Khalifeh",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1941–",
+    "role": "Novelist",
+    "bio": "Her novels explore Palestinian society, women’s lives, and the pressures of occupation, offering nuanced portraits of resistance and everyday life.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Susan Abulhawa",
+    "category": "Resistance & Rights",
+    "origin": "Palestine / United States",
+    "years": "1970–",
+    "role": "Novelist and human rights advocate",
+    "bio": "Her novel Mornings in Jenin brought Palestinian family history and displacement to a wide international readership.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Mona Hatoum",
+    "category": "Resistance & Rights",
+    "origin": "Palestine / Lebanon / United Kingdom",
+    "years": "1952–",
+    "role": "Visual artist",
+    "bio": "Her installations and sculptures examine exile, borders, surveillance, and the instability of home and belonging.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Emily Jacir",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1970–",
+    "role": "Artist and filmmaker",
+    "bio": "Her work explores memory, migration, and Palestinian histories, often using archives and personal testimony.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Hind al-Husseini",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1916–1995",
+    "role": "Educator and humanitarian",
+    "bio": "Founded the Dar al-Tifl al-Arabi school and cared for children orphaned after the 1948 Deir Yassin massacre.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Zuleikha al-Shihabi",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1903–1992",
+    "role": "Women’s rights organizer",
+    "bio": "A Jerusalem-based organizer who helped build Palestinian women’s associations and supported social welfare and national causes.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Widad Kawar",
+    "category": "Resistance & Rights",
+    "origin": "Palestine / Jordan",
+    "years": "1931–",
+    "role": "Cultural heritage collector",
+    "bio": "Documented and preserved Palestinian and Jordanian traditional dress and embroidery, protecting cultural memory through decades of displacement.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "May Ziadeh",
+    "category": "Resistance & Rights",
+    "origin": "Palestine / Lebanon",
+    "years": "1886–1941",
+    "role": "Writer and intellectual",
+    "bio": "A pioneering Arab literary figure whose salon welcomed writers and thinkers and whose essays argued for education and women’s emancipation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Samira Azzam",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1927–1967",
+    "role": "Short-story writer and translator",
+    "bio": "Her stories portrayed the lives and losses of Palestinians, especially refugees, with humane detail and literary precision.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Laila Shahid",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1949–2023",
+    "role": "Diplomat",
+    "bio": "Represented Palestine in Europe for decades, explaining Palestinian history and political aspirations to international audiences.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Rima Khalaf",
+    "category": "Resistance & Rights",
+    "origin": "Palestine / Jordan",
+    "years": "1953–",
+    "role": "Economist and public servant",
+    "bio": "A Palestinian-Jordanian economist who served in senior UN roles and resigned from a UN position after a report on apartheid in the occupied Palestinian territory was withdrawn.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Naila Ayesh",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1958–",
+    "role": "Women’s and community organizer",
+    "bio": "A Palestinian organizer associated with grassroots women’s committees and community-based work under occupation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Rawan Damen",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1973–",
+    "role": "Documentary filmmaker",
+    "bio": "Creates documentaries on Palestinian history, memory, and political life, making archival material accessible to broad audiences.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Suad Amiry",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1951–",
+    "role": "Architect and writer",
+    "bio": "Founded the Riwaq Centre for Architectural Conservation and writes about Palestinian homes, heritage, and life under occupation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Najat Abu Baker",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1968–",
+    "role": "Politician and advocate",
+    "bio": "A Palestinian public figure who has spoken about women’s participation in political life and social accountability.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Meena Keshwar Kamal",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1956–1987",
+    "role": "Feminist and founder of RAWA",
+    "bio": "Founded the Revolutionary Association of the Women of Afghanistan (RAWA), organizing women for education, independence, and democracy while opposing occupation and fundamentalism.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Malalai Joya",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1978–",
+    "role": "Former parliamentarian and activist",
+    "bio": "A vocal critic of warlords, foreign military intervention, and Taliban rule who has advocated for Afghan democracy and women’s rights.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Sima Samar",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1957–",
+    "role": "Doctor and human rights advocate",
+    "bio": "Founded the Shuhada Organization, supporting health care and education for women and girls, especially in underserved Afghan communities.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Suraya Pakzad",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1972–",
+    "role": "Women’s rights activist",
+    "bio": "Founded Voice of Women Organization, providing support and services to women affected by domestic violence and discrimination.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Habiba Sarabi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1956–",
+    "role": "Politician and physician",
+    "bio": "Afghanistan’s first woman provincial governor, she has worked in public health, education, and women’s participation in government.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Zarifa Ghafari",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1992–",
+    "role": "Former mayor and women’s rights advocate",
+    "bio": "Became one of Afghanistan’s youngest female mayors and continued speaking internationally about women’s safety and public leadership.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Jamila Afghani",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1976–",
+    "role": "Education activist",
+    "bio": "Founded the Noor Educational and Capacity Development Organization and has worked with religious leaders to support girls’ education and women’s rights.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Selay Ghaffar",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1983–",
+    "role": "Political and women’s rights activist",
+    "bio": "A spokesperson for the Solidarity Party of Afghanistan who has criticized war, corruption, and gender oppression.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Mahbouba Seraj",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1948–",
+    "role": "Women’s rights advocate",
+    "bio": "Founded the Afghan Women’s Network and has worked for decades on women’s protection, education, and access to justice.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Freshta Karim",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1992–",
+    "role": "Civic innovator and children’s advocate",
+    "bio": "Founded Charmaghz, a mobile library initiative that brought books and learning opportunities to children across Kabul.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Nargis Nehan",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1972–",
+    "role": "Economist and former minister",
+    "bio": "A former minister and civic leader who has advocated for accountable government, women’s participation, and economic opportunity.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Kubra Khademi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1989–",
+    "role": "Performance artist",
+    "bio": "Uses performance and visual art to challenge gender violence, public harassment, and restrictions on women’s bodies and freedom.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Roya Mahboob",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1987–",
+    "role": "Technology entrepreneur",
+    "bio": "Founded an Afghan technology company and supported digital literacy and robotics education for girls through the Digital Citizen Fund.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Homeira Qaderi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1980–",
+    "role": "Writer and educator",
+    "bio": "Her novels and essays explore women’s lives in Afghanistan; she has also advocated for girls’ education and literary expression.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Nadia Anjuman",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1980–2005",
+    "role": "Poet",
+    "bio": "A Herat poet whose writing gave voice to women’s constrained lives and aspirations; her work became widely read after her death.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Shafiqa Habibi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1941–",
+    "role": "Journalist and women’s rights advocate",
+    "bio": "A broadcaster and organizer who supported women journalists and promoted women’s participation in public life.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Soraya Tarzi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1899–1968",
+    "role": "Queen and education reformer",
+    "bio": "As queen, she supported girls’ education, women’s public participation, and reforms in early twentieth-century Afghanistan.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Malalai of Maiwand",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "c. 1861–1880",
+    "role": "Folk heroine",
+    "bio": "Remembered in Afghan history and poetry for inspiring Afghan forces during the Second Anglo-Afghan War; accounts of her life blend history and national legend.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Rangina Hamidi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan / United States",
+    "years": "1977–",
+    "role": "Educator and social entrepreneur",
+    "bio": "Founded Kandahar Treasure, supporting women artisans through traditional embroidery, and later served as Afghanistan’s minister of education.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Fatana Ishaq Gailani",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1954–",
+    "role": "Women’s rights advocate",
+    "bio": "Founded the Afghanistan Women’s Council and has worked on education, humanitarian assistance, and women’s participation in public life.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Randa Siniora",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1953–",
+    "role": "Human rights lawyer",
+    "bio": "A Palestinian lawyer and women’s rights advocate who has led efforts to document gender-based violence and strengthen legal protections for women.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Nadera Shalhoub-Kevorkian",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1974–",
+    "role": "Scholar and human rights advocate",
+    "bio": "A Palestinian scholar whose research examines gender, state violence, childhood, and the lived effects of occupation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Maha Abu-Dayyeh",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1955–2015",
+    "role": "Women’s rights organizer",
+    "bio": "Founded the Women’s Centre for Legal Aid and Counselling, advancing legal support and protection for Palestinian women.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Liana Badr",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1955–",
+    "role": "Writer and filmmaker",
+    "bio": "A Palestinian novelist and filmmaker whose work preserves stories of displacement, memory, and women’s experiences.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Mariam Barghouti",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1993–",
+    "role": "Writer and journalist",
+    "bio": "Reports and writes on Palestinian life, movement restrictions, and the human impact of occupation for international audiences.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Laila El-Haddad",
+    "category": "Resistance & Rights",
+    "origin": "Palestine / United States",
+    "years": "1970–",
+    "role": "Writer and journalist",
+    "bio": "A Palestinian-American writer who documents Gaza’s everyday life, food culture, and family stories beyond headlines.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Reem Fadda",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1973–",
+    "role": "Curator and art historian",
+    "bio": "A Palestinian curator whose exhibitions foreground modern and contemporary Arab art and the cultural histories of Palestine.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Rana Bishara",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1971–",
+    "role": "Visual artist",
+    "bio": "Uses installation and mixed media to explore Palestinian identity, memory, land, and the experience of living under occupation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Ruba Salih",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1966–",
+    "role": "Anthropologist",
+    "bio": "Studies migration, gender, diaspora, and Palestinian displacement, highlighting how political histories shape everyday life.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Shadia Mansour",
+    "category": "Resistance & Rights",
+    "origin": "Palestine / United Kingdom",
+    "years": "1985–",
+    "role": "Hip-hop artist",
+    "bio": "A Palestinian-British rapper whose music addresses identity, cultural heritage, and resistance to stereotypes and erasure.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Shukria Barakzai",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1972–",
+    "role": "Journalist and former parliamentarian",
+    "bio": "Founded a women’s magazine and served in Afghanistan’s parliament, speaking publicly for women’s rights and democratic participation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Shaharzad Akbar",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1985–",
+    "role": "Human rights advocate",
+    "bio": "A former chair of Afghanistan’s human rights commission who has documented abuses and advocated for accountability and equality.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Wazhma Frogh",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1981–",
+    "role": "Peace and women’s rights activist",
+    "bio": "Founded the Research Institute for Women, Peace and Security and works to include Afghan women in peacebuilding.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Mary Akrami",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1975–",
+    "role": "Women’s rights organizer",
+    "bio": "Leads the Afghan Women Skills Development Center, supporting survivors of violence and women’s access to services.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Roya Sadat",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1983–",
+    "role": "Film director",
+    "bio": "One of Afghanistan’s pioneering women filmmakers, she tells stories about women’s lives, history, and resistance through cinema.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Nadia Ghulam",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1985–",
+    "role": "Writer and educator",
+    "bio": "An Afghan author and speaker whose life story and advocacy highlight the effects of war and the importance of girls’ education.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Zarghuna Kargar",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1982–",
+    "role": "Journalist and author",
+    "bio": "A journalist and author who has brought Afghan women’s experiences and personal stories to international audiences.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Sahar Fetrat",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1990–",
+    "role": "Researcher and women’s rights advocate",
+    "bio": "Documents gender-based violence and the impact of restrictions on Afghan women, combining research with human rights advocacy.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Fawzia Koofi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1975–",
+    "role": "Politician and peace negotiator",
+    "bio": "A former Afghan parliamentarian and women’s rights campaigner who took part in peace negotiations and advocated for women’s political voice.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Lima Azimi",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1980–",
+    "role": "Athlete and women’s participation symbol",
+    "bio": "Represented Afghanistan in athletics at the 2004 Olympics and became a symbol of women’s return to public sport after Taliban rule.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Yaa Asantewaa",
+    "category": "Resistance & Rights",
+    "origin": "Ghana",
+    "years": "c. 1840–1921",
+    "role": "Queen mother and anti-colonial leader",
+    "bio": "Led the Asante resistance to British colonial rule during the War of the Golden Stool and became an enduring symbol of Ghanaian courage.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Funmilayo Ransome-Kuti",
+    "category": "Resistance & Rights",
+    "origin": "Nigeria",
+    "years": "1900–1978",
+    "role": "Educator and women’s rights organizer",
+    "bio": "Led mass campaigns against unfair taxation and colonial authority in Abeokuta and helped build Nigeria’s women’s movement.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Winnie Madikizela-Mandela",
+    "category": "Resistance & Rights",
+    "origin": "South Africa",
+    "years": "1936–2018",
+    "role": "Anti-apartheid activist",
+    "bio": "A prominent and controversial anti-apartheid figure who endured detention and banishment; her legacy includes both resistance and serious controversy.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Lilian Ngoyi",
+    "category": "Resistance & Rights",
+    "origin": "South Africa",
+    "years": "1911–1980",
+    "role": "Anti-apartheid leader",
+    "bio": "A trade unionist and leader of the 1956 Women’s March against pass laws, she helped organize women across racial and political lines.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Albertina Sisulu",
+    "category": "Resistance & Rights",
+    "origin": "South Africa",
+    "years": "1918–2011",
+    "role": "Anti-apartheid activist and nurse",
+    "bio": "A leading organizer in the anti-apartheid movement who supported community networks, political prisoners, and women’s mobilization.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Ruth First",
+    "category": "Resistance & Rights",
+    "origin": "South Africa",
+    "years": "1925–1982",
+    "role": "Journalist and anti-apartheid activist",
+    "bio": "Investigated apartheid and state repression through journalism and scholarship and worked with the anti-apartheid movement in exile.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Bibi Titi Mohamed",
+    "category": "Resistance & Rights",
+    "origin": "Tanzania",
+    "years": "1926–2000",
+    "role": "Independence organizer",
+    "bio": "Helped mobilize women in support of Tanganyika’s independence movement and became a prominent political organizer.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Muthoni wa Kirima",
+    "category": "Resistance & Rights",
+    "origin": "Kenya",
+    "years": "1931–2023",
+    "role": "Mau Mau freedom fighter",
+    "bio": "A woman who joined the Kenyan anti-colonial struggle and became one of the movement’s best-known female veterans.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Mekatilili wa Menza",
+    "category": "Resistance & Rights",
+    "origin": "Kenya",
+    "years": "c. 1860s–1924",
+    "role": "Anti-colonial leader",
+    "bio": "A Giriama leader who organized resistance to British colonial policies and defended local autonomy and cultural practices.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Margaret Ekpo",
+    "category": "Resistance & Rights",
+    "origin": "Nigeria",
+    "years": "1914–2006",
+    "role": "Political and women’s rights activist",
+    "bio": "Organized women in southeastern Nigeria, challenged colonial-era discrimination, and became one of the country’s pioneering women politicians.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Gambo Sawaba",
+    "category": "Resistance & Rights",
+    "origin": "Nigeria",
+    "years": "1933–2001",
+    "role": "Political and social reformer",
+    "bio": "Campagined for women’s rights, education, and political participation in northern Nigeria, despite imprisonment and intimidation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Amina of Zazzau",
+    "category": "Resistance & Rights",
+    "origin": "Nigeria",
+    "years": "16th century",
+    "role": "Queen and military leader",
+    "bio": "A Hausa ruler remembered for expanding Zazzau’s influence and strengthening its trade and fortifications; details of her life are partly legendary.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Sophie de Bruyn",
+    "category": "Resistance & Rights",
+    "origin": "South Africa",
+    "years": "1933–",
+    "role": "Anti-apartheid organizer",
+    "bio": "One of the leaders of the 1956 Women’s March, she helped mobilize women against apartheid pass laws.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Berta Cáceres",
+    "category": "Resistance & Rights",
+    "origin": "Honduras",
+    "years": "1971–2016",
+    "role": "Indigenous and environmental activist",
+    "bio": "Co-founded COPINH and organized Indigenous Lenca communities to defend land and rivers from destructive development projects.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Aoua Kéita",
+    "category": "Resistance & Rights",
+    "origin": "Mali",
+    "years": "1912–1980",
+    "role": "Midwife and independence activist",
+    "bio": "A leading figure in Mali’s independence movement and a pioneering advocate for women’s political participation.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Aminata Traoré",
+    "category": "Resistance & Rights",
+    "origin": "Mali",
+    "years": "1947–",
+    "role": "Writer and anti-globalization activist",
+    "bio": "Critiques economic policies that deepen inequality and has advocated for African sovereignty, cultural dignity, and social justice.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Aruna Asaf Ali",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1909–1996",
+    "role": "Independence activist",
+    "bio": "A leading figure in the Quit India movement, she raised the Congress flag in Bombay in 1942 and continued underground resistance to British rule.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Usha Mehta",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1920–2000",
+    "role": "Freedom movement organizer",
+    "bio": "Helped run the clandestine Congress Radio during the Quit India movement, broadcasting messages challenging British rule.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Matangini Hazra",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1870–1942",
+    "role": "Independence activist",
+    "bio": "A participant in the Indian independence movement who was killed while leading a protest march against British rule.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Kanaklata Barua",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1924–1942",
+    "role": "Independence activist",
+    "bio": "A young Assamese freedom fighter remembered for leading a procession to hoist the Indian flag during the Quit India movement.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Pritilata Waddedar",
+    "category": "Resistance & Rights",
+    "origin": "India / Bangladesh",
+    "years": "1911–1932",
+    "role": "Anti-colonial revolutionary",
+    "bio": "A Bengali schoolteacher who joined the anti-British independence struggle and became a symbol of women’s participation in it.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Kalpana Datta",
+    "category": "Resistance & Rights",
+    "origin": "India / Bangladesh",
+    "years": "1913–1995",
+    "role": "Independence activist",
+    "bio": "A member of the Chittagong revolutionary movement who took part in anti-colonial organizing against British rule.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Rani Gaidinliu",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1915–1993",
+    "role": "Anti-colonial and Indigenous leader",
+    "bio": "A Naga spiritual and political leader who resisted British rule and advocated for the rights and identity of her people.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Begum Hazrat Mahal",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1820–1879",
+    "role": "Anti-colonial leader",
+    "bio": "Led resistance in Awadh during the Indian Rebellion of 1857 and opposed the British annexation of her kingdom.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Kamaladevi Chattopadhyay",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1903–1988",
+    "role": "Freedom fighter and cultural reformer",
+    "bio": "Joined the independence movement, advocated for women’s rights, and helped revive Indian crafts and cooperative institutions.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Kasturba Gandhi",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1869–1944",
+    "role": "Independence activist",
+    "bio": "Worked alongside other campaigners in India’s independence movement, organizing women and participating in civil disobedience.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Durgawati Devi",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1907–1999",
+    "role": "Independence activist",
+    "bio": "Supported revolutionary anti-colonial networks and helped fugitives evade British authorities during India’s freedom struggle.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Sucheta Kripalani",
+    "category": "Resistance & Rights",
+    "origin": "India",
+    "years": "1908–1974",
+    "role": "Independence activist and politician",
+    "bio": "Participated in the Quit India movement and later became the first woman chief minister of an Indian state.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Rosa Luxemburg",
+    "category": "Resistance & Rights",
+    "origin": "Poland / Germany",
+    "years": "1871–1919",
+    "role": "Socialist thinker and anti-war activist",
+    "bio": "A revolutionary socialist who opposed militarism and imperialism and argued for mass democratic participation in political change.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Clara Zetkin",
+    "category": "Resistance & Rights",
+    "origin": "Germany",
+    "years": "1857–1933",
+    "role": "Socialist and women’s rights organizer",
+    "bio": "Organized working women, campaigned for women’s suffrage, and helped establish International Women’s Day traditions.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Alexandra Kollontai",
+    "category": "Resistance & Rights",
+    "origin": "Russia",
+    "years": "1872–1952",
+    "role": "Revolutionary and diplomat",
+    "bio": "A socialist feminist who wrote about women’s economic independence and family life and became one of the first women ambassadors.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Claudia Jones",
+    "category": "Resistance & Rights",
+    "origin": "Trinidad / United Kingdom",
+    "years": "1915–1964",
+    "role": "Writer and anti-racist organizer",
+    "bio": "A communist and feminist organizer who connected anti-colonialism, racial justice, and women’s liberation; she founded the West Indian Gazette.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Angela Davis",
+    "category": "Resistance & Rights",
+    "origin": "United States",
+    "years": "1944–",
+    "role": "Scholar and activist",
+    "bio": "A philosopher and campaigner whose work examines prisons, racism, class, and the global history of liberation movements.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Fannie Lou Hamer",
+    "category": "Resistance & Rights",
+    "origin": "United States",
+    "years": "1917–1977",
+    "role": "Civil rights and voting rights activist",
+    "bio": "Helped organize voter registration in Mississippi and challenged racial exclusion through the Mississippi Freedom Democratic Party.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Ella Baker",
+    "category": "Resistance & Rights",
+    "origin": "United States",
+    "years": "1903–1986",
+    "role": "Civil rights organizer",
+    "bio": "Built grassroots leadership and helped shape the Student Nonviolent Coordinating Committee, emphasizing collective organizing over individual celebrity.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Septima Poinsette Clark",
+    "category": "Resistance & Rights",
+    "origin": "United States",
+    "years": "1898–1987",
+    "role": "Educator and civil rights activist",
+    "bio": "Developed citizenship schools that taught literacy and civic skills, helping African Americans overcome barriers to voting.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Pauli Murray",
+    "category": "Resistance & Rights",
+    "origin": "United States",
+    "years": "1910–1985",
+    "role": "Lawyer and civil rights thinker",
+    "bio": "A legal scholar and activist whose arguments about race and sex discrimination influenced later civil rights and gender-equality law.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Assata Shakur",
+    "category": "Resistance & Rights",
+    "origin": "United States / Cuba",
+    "years": "1947–",
+    "role": "Activist and author",
+    "bio": "A former Black Liberation Army member whose autobiography and political life remain subjects of debate; she has written about racism and state power.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Djamila Bouhired",
+    "category": "Resistance & Rights",
+    "origin": "Algeria",
+    "years": "1935–",
+    "role": "Anti-colonial activist",
+    "bio": "A participant in Algeria’s war of independence whose trial and imprisonment became an international focus of opposition to French colonial rule.",
+    "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Lalla Fatma N’Soumer",
+    "category": "Resistance & Rights",
+    "origin": "Algeria",
+    "years": "c. 1830–1863",
+    "role": "Anti-colonial resistance leader",
+    "bio": "A Kabyle leader who organized resistance to French conquest in nineteenth-century Algeria and became a symbol of Algerian independence.",
+    "focus": "Anti-colonial & human rights history"
   }
 ];
