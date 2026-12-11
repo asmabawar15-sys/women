@@ -4,7 +4,7 @@ const searchInput = document.getElementById('searchInput');
 const resultCount = document.getElementById('resultCount');
 const emptyState = document.getElementById('emptyState');
 const dialog = document.getElementById('bioDialog');
-const categories = ['All', 'Resistance & Rights', 'Science', 'Leadership', 'Arts', 'Activism', 'Sports', 'Literature'];
+const categories = ['All', 'Palestine', 'Afghanistan', 'Resistance & Rights', 'Science', 'Leadership', 'Arts', 'Activism', 'Sports', 'Literature'];
 const tones = ['#9b6d5d','#6f817b','#b78c75','#7b6b83','#8b7864','#71818a','#a87967','#6d7568'];
 let activeCategory = 'All';
 let visibleWomen = [...women];
@@ -34,17 +34,18 @@ const portraitObserver = ('IntersectionObserver' in window)
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           portraitObserver.unobserve(entry.target);
-          loadPortrait(entry.target.dataset.name, entry.target);
+          const img = entry.target.querySelector('.card-photo');
+          if (img) loadPortrait(img.dataset.name, img, img.dataset.origin);
         }
       });
-    }, { rootMargin: '180px' })
+    }, { rootMargin: '220px' })
   : null;
-async function loadPortrait(name, img) {
+async function loadPortrait(name, img, origin = '') {
   if (!img) return;
   try {
     let summary = portraitCache.get(name);
     if (!summary) {
-      const searchUrl = `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent('"' + name + '"')}&srlimit=1&format=json&origin=*`;
+      const searchUrl = `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent('"' + name + '" ' + origin + ' woman')}&srlimit=1&format=json&origin=*`;
       const searchResponse = await fetch(searchUrl);
       if (!searchResponse.ok) throw new Error('Wikipedia search unavailable');
       const searchData = await searchResponse.json();
@@ -68,7 +69,7 @@ async function loadPortrait(name, img) {
 function render() {
   const term = searchInput.value.trim().toLowerCase();
   visibleWomen = women.filter(w => {
-    const categoryMatch = activeCategory === 'All' || w.category === activeCategory;
+    const categoryMatch = activeCategory === 'All' || (activeCategory === 'Palestine' ? w.origin.includes('Palestine') : activeCategory === 'Afghanistan' ? w.origin.includes('Afghanistan') : w.category === activeCategory);
     const textMatch = [w.name,w.category,w.origin,w.role,w.bio].join(' ').toLowerCase().includes(term);
     return categoryMatch && textMatch;
   });
@@ -84,8 +85,9 @@ function render() {
     card.innerHTML = `<div class="card-art" style="--tone:${tone};--tilt:${(originalIndex%5-2)*3}deg"><span class="card-index">${String(originalIndex+1).padStart(3,'0')}</span><span class="card-initials">${initials(woman.name)}</span><img class="card-photo" alt="Portrait of ${woman.name}" loading="lazy" hidden><span class="card-category">${woman.category}</span></div><div class="card-info"><h3>${woman.name}</h3><p>${woman.role} · ${woman.origin}</p><div class="card-bottom"><span>${woman.years}</span><span>READ STORY ↗</span></div></div>`;
     const photo = card.querySelector('.card-photo');
     photo.dataset.name = woman.name;
-    if (portraitObserver) portraitObserver.observe(photo);
-    else loadPortrait(woman.name, photo);
+    photo.dataset.origin = woman.origin;
+    if (portraitObserver) portraitObserver.observe(card);
+    else loadPortrait(woman.name, photo, woman.origin);
     card.addEventListener('click', () => openBio(woman));
     card.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openBio(woman); }});
     grid.appendChild(card);
@@ -105,7 +107,7 @@ function openBio(woman) {
   const dialogCredit = document.getElementById('photoCredit');
   dialogPhoto.hidden = true;
   dialogCredit.hidden = true;
-  loadPortrait(woman.name, dialogPhoto).then(() => {
+  loadPortrait(woman.name, dialogPhoto, woman.origin).then(() => {
     const cached = portraitCache.get(woman.name);
     const page = cached?.content_urls?.desktop?.page;
     if (page && dialogPhoto.src) {
