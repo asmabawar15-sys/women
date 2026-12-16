@@ -216,44 +216,12 @@ const women = [
     "bio": "A leading Egyptian feminist who founded the Egyptian Feminist Union and campaigned for women's education and public participation."
   },
   {
-    "name": "Benazir Bhutto",
-    "category": "Leadership",
-    "origin": "Pakistan",
-    "years": "1953–2007",
-    "role": "Prime minister",
-    "bio": "Pakistan's first woman prime minister and the first woman to lead a democratic government in a Muslim-majority country in modern times."
-  },
-  {
-    "name": "Indira Gandhi",
-    "category": "Leadership",
-    "origin": "India",
-    "years": "1917–1984",
-    "role": "Prime minister",
-    "bio": "India's first and, to date, only woman prime minister, serving across two periods and shaping the country's domestic and international politics."
-  },
-  {
     "name": "Ellen Johnson Sirleaf",
     "category": "Leadership",
     "origin": "Liberia",
     "years": "1938–",
     "role": "President and economist",
     "bio": "Africa's first elected female head of state, she helped lead Liberia's post-war recovery and shared the 2011 Nobel Peace Prize."
-  },
-  {
-    "name": "Jacinda Ardern",
-    "category": "Leadership",
-    "origin": "New Zealand",
-    "years": "1980–",
-    "role": "Former prime minister",
-    "bio": "As prime minister, she became known internationally for her communication and crisis leadership, and for bringing a young family into the public role."
-  },
-  {
-    "name": "Angela Merkel",
-    "category": "Leadership",
-    "origin": "Germany",
-    "years": "1954–",
-    "role": "Former chancellor",
-    "bio": "Germany's first woman chancellor, she served for 16 years and became one of Europe's most influential political leaders."
   },
   {
     "name": "Sirimavo Bandaranaike",
@@ -264,28 +232,12 @@ const women = [
     "bio": "Became the world's first woman prime minister in 1960 and served as a major political figure in Sri Lanka for decades."
   },
   {
-    "name": "Golda Meir",
-    "category": "Leadership",
-    "origin": "Israel",
-    "years": "1898–1978",
-    "role": "Prime minister",
-    "bio": "One of the first women to lead a modern state, she served as Israel's prime minister from 1969 to 1974."
-  },
-  {
     "name": "Queen Nzinga",
     "category": "Leadership",
     "origin": "Ndongo and Matamba",
     "years": "c. 1583–1663",
     "role": "Monarch and diplomat",
     "bio": "Resisted Portuguese expansion in present-day Angola through diplomacy, statecraft, and military leadership."
-  },
-  {
-    "name": "Aung San Suu Kyi",
-    "category": "Leadership",
-    "origin": "Myanmar",
-    "years": "1945–",
-    "role": "Political figure",
-    "bio": "Became a prominent symbol of Myanmar's pro-democracy movement and received the Nobel Peace Prize in 1991; her later record and role have also drawn extensive criticism."
   },
   {
     "name": "Shirin Ebadi",
@@ -480,46 +432,6 @@ const women = [
     "bio": "A singular musician whose work blended jazz, blues, classical, and soul with powerful songs connected to the civil rights movement."
   },
   {
-    "name": "Aretha Franklin",
-    "category": "Arts",
-    "origin": "United States",
-    "years": "1942–2018",
-    "role": "Singer",
-    "bio": "Known as the Queen of Soul, she became one of the most influential voices in popular music and an enduring symbol of musical excellence."
-  },
-  {
-    "name": "Beyoncé",
-    "category": "Arts",
-    "origin": "United States",
-    "years": "1981–",
-    "role": "Singer and performer",
-    "bio": "A globally influential artist whose music, performances, and visual projects have shaped contemporary pop and R&B and celebrated Black culture."
-  },
-  {
-    "name": "Rihanna",
-    "category": "Arts",
-    "origin": "Barbados",
-    "years": "1988–",
-    "role": "Singer and entrepreneur",
-    "bio": "A chart-topping artist who expanded into beauty and fashion entrepreneurship, including the Fenty brands."
-  },
-  {
-    "name": "Maya Plisetskaya",
-    "category": "Arts",
-    "origin": "Russia",
-    "years": "1925–2015",
-    "role": "Ballet dancer",
-    "bio": "One of the twentieth century's great ballerinas, celebrated for her expressive performances and long career with the Bolshoi Ballet."
-  },
-  {
-    "name": "Misty Copeland",
-    "category": "Arts",
-    "origin": "United States",
-    "years": "1982–",
-    "role": "Ballet dancer",
-    "bio": "Became the first Black woman promoted to principal dancer at American Ballet Theatre, inspiring wider representation in ballet."
-  },
-  {
     "name": "Serena Williams",
     "category": "Sports",
     "origin": "United States",
@@ -550,14 +462,6 @@ const women = [
     "years": "1940–1994",
     "role": "Sprinter",
     "bio": "Overcame childhood illness to become an Olympic champion and the first American woman to win three gold medals in a single Olympic Games."
-  },
-  {
-    "name": "Nadia Comăneci",
-    "category": "Sports",
-    "origin": "Romania",
-    "years": "1961–",
-    "role": "Gymnast",
-    "bio": "Made Olympic history at the 1976 Montreal Games by earning the first perfect 10 in Olympic gymnastics."
   },
   {
     "name": "Althea Gibson",
@@ -640,36 +544,12 @@ const women = [
     "bio": "A gospel musician whose electric guitar playing and performance style helped shape the sound of early rock and roll."
   },
   {
-    "name": "Ella Fitzgerald",
-    "category": "Arts",
-    "origin": "United States",
-    "years": "1917–1996",
-    "role": "Jazz singer",
-    "bio": "Known as the First Lady of Song, she became one of the most celebrated jazz vocalists, admired for her range and improvisation."
-  },
-  {
     "name": "Josephine Baker",
     "category": "Arts",
     "origin": "United States / France",
     "years": "1906–1975",
     "role": "Performer and resistance agent",
     "bio": "An international entertainer who also supported the French Resistance during World War II and later campaigned against racism."
-  },
-  {
-    "name": "Lata Mangeshkar",
-    "category": "Arts",
-    "origin": "India",
-    "years": "1929–2022",
-    "role": "Playback singer",
-    "bio": "One of India's most influential singers, whose voice featured in thousands of songs across several decades of Indian cinema."
-  },
-  {
-    "name": "Asha Bhosle",
-    "category": "Arts",
-    "origin": "India",
-    "years": "1933–",
-    "role": "Playback singer",
-    "bio": "A prolific Indian singer whose versatile voice spans film music, pop, classical, and many other genres."
   },
   {
     "name": "Amrita Sher-Gil",
@@ -718,22 +598,6 @@ const women = [
     "years": "1931–2021",
     "role": "Writer and physician",
     "bio": "Her books and activism challenged gender inequality and social restrictions, making her a prominent feminist voice in the Arab world."
-  },
-  {
-    "name": "Queen Elizabeth II",
-    "category": "Leadership",
-    "origin": "United Kingdom",
-    "years": "1926–2022",
-    "role": "Monarch",
-    "bio": "The longest-reigning British monarch, she served as a public figure through major social and political changes over seven decades."
-  },
-  {
-    "name": "Catherine the Great",
-    "category": "Leadership",
-    "origin": "Russia",
-    "years": "1729–1796",
-    "role": "Empress",
-    "bio": "Ruled the Russian Empire for more than three decades, expanded its territory, and supported aspects of education and the arts."
   },
   {
     "name": "Joan of Arc",
@@ -840,14 +704,6 @@ const women = [
     "bio": "A pioneering naturalist whose research on fleas, butterflies, and chemical ecology advanced understanding of animal relationships."
   },
   {
-    "name": "Saina Nehwal",
-    "category": "Sports",
-    "origin": "India",
-    "years": "1990–",
-    "role": "Badminton player",
-    "bio": "A leading Indian badminton champion who helped raise the sport's profile nationally and won an Olympic bronze medal."
-  },
-  {
     "name": "P. V. Sindhu",
     "category": "Sports",
     "origin": "India",
@@ -869,8 +725,9 @@ const women = [
     "origin": "Palestine",
     "years": "1944–",
     "role": "Palestinian political activist",
-    "bio": "A prominent figure in the Palestinian national movement whose memoir and public work have kept attention on displacement, self-determination, and Palestinian political history.",
-    "focus": "Anti-colonial & human rights history"
+    "bio": "A prominent figure in the Palestinian national movement whose memoir and public work have kept attention on displacement, self-determination, and Palestinian political history. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Marxist / PFLP"
   },
   {
     "name": "Hanan Ashrawi",
@@ -878,7 +735,7 @@ const women = [
     "origin": "Palestine",
     "years": "1946–",
     "role": "Scholar and political leader",
-    "bio": "A scholar, legislator, and longtime Palestinian spokesperson who has advocated for Palestinian rights and participated in peace negotiations.",
+    "bio": "A scholar, legislator, and longtime Palestinian spokesperson who has advocated for Palestinian rights and participated in peace negotiations. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -887,8 +744,9 @@ const women = [
     "origin": "Palestine",
     "years": "1963–",
     "role": "Politician and human rights advocate",
-    "bio": "A Palestinian legislator and advocate whose work has focused on prisoners’ rights, women’s rights, and political representation.",
-    "focus": "Anti-colonial & human rights history"
+    "bio": "A Palestinian legislator and advocate whose work has focused on prisoners’ rights, women’s rights, and political representation. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Palestinian left / PFLP"
   },
   {
     "name": "Shadia Abu Ghazaleh",
@@ -896,8 +754,9 @@ const women = [
     "origin": "Palestine",
     "years": "1949–1968",
     "role": "Teacher and political activist",
-    "bio": "An early Palestinian woman activist remembered for her involvement in the Palestinian national movement and for challenging the limited roles available to women.",
-    "focus": "Anti-colonial & human rights history"
+    "bio": "An early Palestinian woman activist remembered for her involvement in the Palestinian national movement and for challenging the limited roles available to women. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Palestinian left / PFLP"
   },
   {
     "name": "Fadwa Tuqan",
@@ -905,7 +764,7 @@ const women = [
     "origin": "Palestine",
     "years": "1917–2003",
     "role": "Poet",
-    "bio": "Known as the poet of Palestine, she wrote about personal freedom, national identity, and life under occupation in work that became central to modern Palestinian literature.",
+    "bio": "Known as the poet of Palestine, she wrote about personal freedom, national identity, and life under occupation in work that became central to modern Palestinian literature. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -914,7 +773,7 @@ const women = [
     "origin": "Palestine",
     "years": "1941–",
     "role": "Novelist",
-    "bio": "Her novels explore Palestinian society, women’s lives, and the pressures of occupation, offering nuanced portraits of resistance and everyday life.",
+    "bio": "Her novels explore Palestinian society, women’s lives, and the pressures of occupation, offering nuanced portraits of resistance and everyday life. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -923,7 +782,7 @@ const women = [
     "origin": "Palestine / United States",
     "years": "1970–",
     "role": "Novelist and human rights advocate",
-    "bio": "Her novel Mornings in Jenin brought Palestinian family history and displacement to a wide international readership.",
+    "bio": "Her novel Mornings in Jenin brought Palestinian family history and displacement to a wide international readership. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -932,7 +791,7 @@ const women = [
     "origin": "Palestine / Lebanon / United Kingdom",
     "years": "1952–",
     "role": "Visual artist",
-    "bio": "Her installations and sculptures examine exile, borders, surveillance, and the instability of home and belonging.",
+    "bio": "Her installations and sculptures examine exile, borders, surveillance, and the instability of home and belonging. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -941,7 +800,7 @@ const women = [
     "origin": "Palestine",
     "years": "1970–",
     "role": "Artist and filmmaker",
-    "bio": "Her work explores memory, migration, and Palestinian histories, often using archives and personal testimony.",
+    "bio": "Her work explores memory, migration, and Palestinian histories, often using archives and personal testimony. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -950,7 +809,7 @@ const women = [
     "origin": "Palestine",
     "years": "1916–1995",
     "role": "Educator and humanitarian",
-    "bio": "Founded the Dar al-Tifl al-Arabi school and cared for children orphaned after the 1948 Deir Yassin massacre.",
+    "bio": "Founded the Dar al-Tifl al-Arabi school and cared for children orphaned after the 1948 Deir Yassin massacre. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -959,7 +818,7 @@ const women = [
     "origin": "Palestine",
     "years": "1903–1992",
     "role": "Women’s rights organizer",
-    "bio": "A Jerusalem-based organizer who helped build Palestinian women’s associations and supported social welfare and national causes.",
+    "bio": "A Jerusalem-based organizer who helped build Palestinian women’s associations and supported social welfare and national causes. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -968,7 +827,7 @@ const women = [
     "origin": "Palestine / Jordan",
     "years": "1931–",
     "role": "Cultural heritage collector",
-    "bio": "Documented and preserved Palestinian and Jordanian traditional dress and embroidery, protecting cultural memory through decades of displacement.",
+    "bio": "Documented and preserved Palestinian and Jordanian traditional dress and embroidery, protecting cultural memory through decades of displacement. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -977,7 +836,7 @@ const women = [
     "origin": "Palestine / Lebanon",
     "years": "1886–1941",
     "role": "Writer and intellectual",
-    "bio": "A pioneering Arab literary figure whose salon welcomed writers and thinkers and whose essays argued for education and women’s emancipation.",
+    "bio": "A pioneering Arab literary figure whose salon welcomed writers and thinkers and whose essays argued for education and women’s emancipation. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -986,7 +845,7 @@ const women = [
     "origin": "Palestine",
     "years": "1927–1967",
     "role": "Short-story writer and translator",
-    "bio": "Her stories portrayed the lives and losses of Palestinians, especially refugees, with humane detail and literary precision.",
+    "bio": "Her stories portrayed the lives and losses of Palestinians, especially refugees, with humane detail and literary precision. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -995,7 +854,7 @@ const women = [
     "origin": "Palestine",
     "years": "1949–2023",
     "role": "Diplomat",
-    "bio": "Represented Palestine in Europe for decades, explaining Palestinian history and political aspirations to international audiences.",
+    "bio": "Represented Palestine in Europe for decades, explaining Palestinian history and political aspirations to international audiences. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1004,7 +863,7 @@ const women = [
     "origin": "Palestine / Jordan",
     "years": "1953–",
     "role": "Economist and public servant",
-    "bio": "A Palestinian-Jordanian economist who served in senior UN roles and resigned from a UN position after a report on apartheid in the occupied Palestinian territory was withdrawn.",
+    "bio": "A Palestinian-Jordanian economist who served in senior UN roles and resigned from a UN position after a report on apartheid in the occupied Palestinian territory was withdrawn. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1013,7 +872,7 @@ const women = [
     "origin": "Palestine",
     "years": "1958–",
     "role": "Women’s and community organizer",
-    "bio": "A Palestinian organizer associated with grassroots women’s committees and community-based work under occupation.",
+    "bio": "A Palestinian organizer associated with grassroots women’s committees and community-based work under occupation. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1022,7 +881,7 @@ const women = [
     "origin": "Palestine",
     "years": "1973–",
     "role": "Documentary filmmaker",
-    "bio": "Creates documentaries on Palestinian history, memory, and political life, making archival material accessible to broad audiences.",
+    "bio": "Creates documentaries on Palestinian history, memory, and political life, making archival material accessible to broad audiences. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1031,7 +890,7 @@ const women = [
     "origin": "Palestine",
     "years": "1951–",
     "role": "Architect and writer",
-    "bio": "Founded the Riwaq Centre for Architectural Conservation and writes about Palestinian homes, heritage, and life under occupation.",
+    "bio": "Founded the Riwaq Centre for Architectural Conservation and writes about Palestinian homes, heritage, and life under occupation. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1040,7 +899,7 @@ const women = [
     "origin": "Palestine",
     "years": "1968–",
     "role": "Politician and advocate",
-    "bio": "A Palestinian public figure who has spoken about women’s participation in political life and social accountability.",
+    "bio": "A Palestinian public figure who has spoken about women’s participation in political life and social accountability. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1049,8 +908,9 @@ const women = [
     "origin": "Afghanistan",
     "years": "1956–1987",
     "role": "Feminist and founder of RAWA",
-    "bio": "Founded the Revolutionary Association of the Women of Afghanistan (RAWA), organizing women for education, independence, and democracy while opposing occupation and fundamentalism.",
-    "focus": "Anti-colonial & human rights history"
+    "bio": "Founded the Revolutionary Association of the Women of Afghanistan (RAWA), organizing women for education, independence, and democracy while opposing occupation and fundamentalism. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Revolutionary feminist / RAWA (not a communist party)"
   },
   {
     "name": "Malalai Joya",
@@ -1058,7 +918,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1978–",
     "role": "Former parliamentarian and activist",
-    "bio": "A vocal critic of warlords, foreign military intervention, and Taliban rule who has advocated for Afghan democracy and women’s rights.",
+    "bio": "A vocal critic of warlords, foreign military intervention, and Taliban rule who has advocated for Afghan democracy and women’s rights. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1067,7 +927,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1957–",
     "role": "Doctor and human rights advocate",
-    "bio": "Founded the Shuhada Organization, supporting health care and education for women and girls, especially in underserved Afghan communities.",
+    "bio": "Founded the Shuhada Organization, supporting health care and education for women and girls, especially in underserved Afghan communities. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1076,7 +936,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1972–",
     "role": "Women’s rights activist",
-    "bio": "Founded Voice of Women Organization, providing support and services to women affected by domestic violence and discrimination.",
+    "bio": "Founded Voice of Women Organization, providing support and services to women affected by domestic violence and discrimination. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1085,7 +945,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1956–",
     "role": "Politician and physician",
-    "bio": "Afghanistan’s first woman provincial governor, she has worked in public health, education, and women’s participation in government.",
+    "bio": "Afghanistan’s first woman provincial governor, she has worked in public health, education, and women’s participation in government. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1094,7 +954,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1992–",
     "role": "Former mayor and women’s rights advocate",
-    "bio": "Became one of Afghanistan’s youngest female mayors and continued speaking internationally about women’s safety and public leadership.",
+    "bio": "Became one of Afghanistan’s youngest female mayors and continued speaking internationally about women’s safety and public leadership. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1103,7 +963,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1976–",
     "role": "Education activist",
-    "bio": "Founded the Noor Educational and Capacity Development Organization and has worked with religious leaders to support girls’ education and women’s rights.",
+    "bio": "Founded the Noor Educational and Capacity Development Organization and has worked with religious leaders to support girls’ education and women’s rights. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1112,7 +972,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1983–",
     "role": "Political and women’s rights activist",
-    "bio": "A spokesperson for the Solidarity Party of Afghanistan who has criticized war, corruption, and gender oppression.",
+    "bio": "A spokesperson for the Solidarity Party of Afghanistan who has criticized war, corruption, and gender oppression. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1121,7 +981,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1948–",
     "role": "Women’s rights advocate",
-    "bio": "Founded the Afghan Women’s Network and has worked for decades on women’s protection, education, and access to justice.",
+    "bio": "Founded the Afghan Women’s Network and has worked for decades on women’s protection, education, and access to justice. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1130,7 +990,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1992–",
     "role": "Civic innovator and children’s advocate",
-    "bio": "Founded Charmaghz, a mobile library initiative that brought books and learning opportunities to children across Kabul.",
+    "bio": "Founded Charmaghz, a mobile library initiative that brought books and learning opportunities to children across Kabul. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1139,7 +999,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1972–",
     "role": "Economist and former minister",
-    "bio": "A former minister and civic leader who has advocated for accountable government, women’s participation, and economic opportunity.",
+    "bio": "A former minister and civic leader who has advocated for accountable government, women’s participation, and economic opportunity. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1148,7 +1008,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1989–",
     "role": "Performance artist",
-    "bio": "Uses performance and visual art to challenge gender violence, public harassment, and restrictions on women’s bodies and freedom.",
+    "bio": "Uses performance and visual art to challenge gender violence, public harassment, and restrictions on women’s bodies and freedom. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1157,7 +1017,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1987–",
     "role": "Technology entrepreneur",
-    "bio": "Founded an Afghan technology company and supported digital literacy and robotics education for girls through the Digital Citizen Fund.",
+    "bio": "Founded an Afghan technology company and supported digital literacy and robotics education for girls through the Digital Citizen Fund. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1166,7 +1026,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1980–",
     "role": "Writer and educator",
-    "bio": "Her novels and essays explore women’s lives in Afghanistan; she has also advocated for girls’ education and literary expression.",
+    "bio": "Her novels and essays explore women’s lives in Afghanistan; she has also advocated for girls’ education and literary expression. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1175,7 +1035,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1980–2005",
     "role": "Poet",
-    "bio": "A Herat poet whose writing gave voice to women’s constrained lives and aspirations; her work became widely read after her death.",
+    "bio": "A Herat poet whose writing gave voice to women’s constrained lives and aspirations; her work became widely read after her death. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1184,7 +1044,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1941–",
     "role": "Journalist and women’s rights advocate",
-    "bio": "A broadcaster and organizer who supported women journalists and promoted women’s participation in public life.",
+    "bio": "A broadcaster and organizer who supported women journalists and promoted women’s participation in public life. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1193,7 +1053,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1899–1968",
     "role": "Queen and education reformer",
-    "bio": "As queen, she supported girls’ education, women’s public participation, and reforms in early twentieth-century Afghanistan.",
+    "bio": "As queen, she supported girls’ education, women’s public participation, and reforms in early twentieth-century Afghanistan. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1202,7 +1062,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "c. 1861–1880",
     "role": "Folk heroine",
-    "bio": "Remembered in Afghan history and poetry for inspiring Afghan forces during the Second Anglo-Afghan War; accounts of her life blend history and national legend.",
+    "bio": "Remembered in Afghan history and poetry for inspiring Afghan forces during the Second Anglo-Afghan War; accounts of her life blend history and national legend. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1220,7 +1080,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1954–",
     "role": "Women’s rights advocate",
-    "bio": "Founded the Afghanistan Women’s Council and has worked on education, humanitarian assistance, and women’s participation in public life.",
+    "bio": "Founded the Afghanistan Women’s Council and has worked on education, humanitarian assistance, and women’s participation in public life. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1229,7 +1089,7 @@ const women = [
     "origin": "Palestine",
     "years": "1953–",
     "role": "Human rights lawyer",
-    "bio": "A Palestinian lawyer and women’s rights advocate who has led efforts to document gender-based violence and strengthen legal protections for women.",
+    "bio": "A Palestinian lawyer and women’s rights advocate who has led efforts to document gender-based violence and strengthen legal protections for women. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1238,7 +1098,7 @@ const women = [
     "origin": "Palestine",
     "years": "1974–",
     "role": "Scholar and human rights advocate",
-    "bio": "A Palestinian scholar whose research examines gender, state violence, childhood, and the lived effects of occupation.",
+    "bio": "A Palestinian scholar whose research examines gender, state violence, childhood, and the lived effects of occupation. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1247,7 +1107,7 @@ const women = [
     "origin": "Palestine",
     "years": "1955–2015",
     "role": "Women’s rights organizer",
-    "bio": "Founded the Women’s Centre for Legal Aid and Counselling, advancing legal support and protection for Palestinian women.",
+    "bio": "Founded the Women’s Centre for Legal Aid and Counselling, advancing legal support and protection for Palestinian women. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1256,7 +1116,7 @@ const women = [
     "origin": "Palestine",
     "years": "1955–",
     "role": "Writer and filmmaker",
-    "bio": "A Palestinian novelist and filmmaker whose work preserves stories of displacement, memory, and women’s experiences.",
+    "bio": "A Palestinian novelist and filmmaker whose work preserves stories of displacement, memory, and women’s experiences. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1265,7 +1125,7 @@ const women = [
     "origin": "Palestine",
     "years": "1993–",
     "role": "Writer and journalist",
-    "bio": "Reports and writes on Palestinian life, movement restrictions, and the human impact of occupation for international audiences.",
+    "bio": "Reports and writes on Palestinian life, movement restrictions, and the human impact of occupation for international audiences. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1274,7 +1134,7 @@ const women = [
     "origin": "Palestine / United States",
     "years": "1970–",
     "role": "Writer and journalist",
-    "bio": "A Palestinian-American writer who documents Gaza’s everyday life, food culture, and family stories beyond headlines.",
+    "bio": "A Palestinian-American writer who documents Gaza’s everyday life, food culture, and family stories beyond headlines. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1283,7 +1143,7 @@ const women = [
     "origin": "Palestine",
     "years": "1973–",
     "role": "Curator and art historian",
-    "bio": "A Palestinian curator whose exhibitions foreground modern and contemporary Arab art and the cultural histories of Palestine.",
+    "bio": "A Palestinian curator whose exhibitions foreground modern and contemporary Arab art and the cultural histories of Palestine. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1292,7 +1152,7 @@ const women = [
     "origin": "Palestine",
     "years": "1971–",
     "role": "Visual artist",
-    "bio": "Uses installation and mixed media to explore Palestinian identity, memory, land, and the experience of living under occupation.",
+    "bio": "Uses installation and mixed media to explore Palestinian identity, memory, land, and the experience of living under occupation. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1301,7 +1161,7 @@ const women = [
     "origin": "Palestine",
     "years": "1966–",
     "role": "Anthropologist",
-    "bio": "Studies migration, gender, diaspora, and Palestinian displacement, highlighting how political histories shape everyday life.",
+    "bio": "Studies migration, gender, diaspora, and Palestinian displacement, highlighting how political histories shape everyday life. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1310,7 +1170,7 @@ const women = [
     "origin": "Palestine / United Kingdom",
     "years": "1985–",
     "role": "Hip-hop artist",
-    "bio": "A Palestinian-British rapper whose music addresses identity, cultural heritage, and resistance to stereotypes and erasure.",
+    "bio": "A Palestinian-British rapper whose music addresses identity, cultural heritage, and resistance to stereotypes and erasure. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1319,7 +1179,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1972–",
     "role": "Journalist and former parliamentarian",
-    "bio": "Founded a women’s magazine and served in Afghanistan’s parliament, speaking publicly for women’s rights and democratic participation.",
+    "bio": "Founded a women’s magazine and served in Afghanistan’s parliament, speaking publicly for women’s rights and democratic participation. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1328,7 +1188,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1985–",
     "role": "Human rights advocate",
-    "bio": "A former chair of Afghanistan’s human rights commission who has documented abuses and advocated for accountability and equality.",
+    "bio": "A former chair of Afghanistan’s human rights commission who has documented abuses and advocated for accountability and equality. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1337,7 +1197,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1981–",
     "role": "Peace and women’s rights activist",
-    "bio": "Founded the Research Institute for Women, Peace and Security and works to include Afghan women in peacebuilding.",
+    "bio": "Founded the Research Institute for Women, Peace and Security and works to include Afghan women in peacebuilding. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1346,7 +1206,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1975–",
     "role": "Women’s rights organizer",
-    "bio": "Leads the Afghan Women Skills Development Center, supporting survivors of violence and women’s access to services.",
+    "bio": "Leads the Afghan Women Skills Development Center, supporting survivors of violence and women’s access to services. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1355,7 +1215,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1983–",
     "role": "Film director",
-    "bio": "One of Afghanistan’s pioneering women filmmakers, she tells stories about women’s lives, history, and resistance through cinema.",
+    "bio": "One of Afghanistan’s pioneering women filmmakers, she tells stories about women’s lives, history, and resistance through cinema. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1364,7 +1224,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1985–",
     "role": "Writer and educator",
-    "bio": "An Afghan author and speaker whose life story and advocacy highlight the effects of war and the importance of girls’ education.",
+    "bio": "An Afghan author and speaker whose life story and advocacy highlight the effects of war and the importance of girls’ education. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1373,7 +1233,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1982–",
     "role": "Journalist and author",
-    "bio": "A journalist and author who has brought Afghan women’s experiences and personal stories to international audiences.",
+    "bio": "A journalist and author who has brought Afghan women’s experiences and personal stories to international audiences. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1382,7 +1242,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1990–",
     "role": "Researcher and women’s rights advocate",
-    "bio": "Documents gender-based violence and the impact of restrictions on Afghan women, combining research with human rights advocacy.",
+    "bio": "Documents gender-based violence and the impact of restrictions on Afghan women, combining research with human rights advocacy. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1391,7 +1251,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1975–",
     "role": "Politician and peace negotiator",
-    "bio": "A former Afghan parliamentarian and women’s rights campaigner who took part in peace negotiations and advocated for women’s political voice.",
+    "bio": "A former Afghan parliamentarian and women’s rights campaigner who took part in peace negotiations and advocated for women’s political voice. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1400,7 +1260,7 @@ const women = [
     "origin": "Afghanistan",
     "years": "1980–",
     "role": "Athlete and women’s participation symbol",
-    "bio": "Represented Afghanistan in athletics at the 2004 Olympics and became a symbol of women’s return to public sport after Taliban rule.",
+    "bio": "Represented Afghanistan in athletics at the 2004 Olympics and became a symbol of women’s return to public sport after Taliban rule. Her story is part of a wider history of women organizing for education, cultural life, political representation, and the right to shape their communities. The circumstances and political positions of these women differed, and their work should be understood in its specific historical context.",
     "focus": "Anti-colonial & human rights history"
   },
   {
@@ -1536,7 +1396,8 @@ const women = [
     "years": "1912–1980",
     "role": "Midwife and independence activist",
     "bio": "A leading figure in Mali’s independence movement and a pioneering advocate for women’s political participation.",
-    "focus": "Anti-colonial & human rights history"
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Socialist / anti-colonial"
   },
   {
     "name": "Aminata Traoré",
@@ -1662,7 +1523,8 @@ const women = [
     "years": "1871–1919",
     "role": "Socialist thinker and anti-war activist",
     "bio": "A revolutionary socialist who opposed militarism and imperialism and argued for mass democratic participation in political change.",
-    "focus": "Anti-colonial & human rights history"
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Marxist / socialist"
   },
   {
     "name": "Clara Zetkin",
@@ -1671,7 +1533,8 @@ const women = [
     "years": "1857–1933",
     "role": "Socialist and women’s rights organizer",
     "bio": "Organized working women, campaigned for women’s suffrage, and helped establish International Women’s Day traditions.",
-    "focus": "Anti-colonial & human rights history"
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Communist / socialist"
   },
   {
     "name": "Alexandra Kollontai",
@@ -1680,7 +1543,8 @@ const women = [
     "years": "1872–1952",
     "role": "Revolutionary and diplomat",
     "bio": "A socialist feminist who wrote about women’s economic independence and family life and became one of the first women ambassadors.",
-    "focus": "Anti-colonial & human rights history"
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Marxist / Bolshevik"
   },
   {
     "name": "Claudia Jones",
@@ -1689,7 +1553,8 @@ const women = [
     "years": "1915–1964",
     "role": "Writer and anti-racist organizer",
     "bio": "A communist and feminist organizer who connected anti-colonialism, racial justice, and women’s liberation; she founded the West Indian Gazette.",
-    "focus": "Anti-colonial & human rights history"
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Communist / anti-racist"
   },
   {
     "name": "Angela Davis",
@@ -1698,7 +1563,8 @@ const women = [
     "years": "1944–",
     "role": "Scholar and activist",
     "bio": "A philosopher and campaigner whose work examines prisons, racism, class, and the global history of liberation movements.",
-    "focus": "Anti-colonial & human rights history"
+    "focus": "Anti-colonial & human rights history",
+    "politicalTradition": "Communist / abolitionist"
   },
   {
     "name": "Fannie Lou Hamer",
@@ -1762,5 +1628,275 @@ const women = [
     "role": "Anti-colonial resistance leader",
     "bio": "A Kabyle leader who organized resistance to French conquest in nineteenth-century Algeria and became a symbol of Algerian independence.",
     "focus": "Anti-colonial & human rights history"
+  },
+  {
+    "name": "Aida Touma-Sliman",
+    "category": "Left & Socialist History",
+    "origin": "Palestine",
+    "years": "1964–",
+    "role": "Communist politician and women’s rights organizer",
+    "bio": "Aida Touma-Sliman is a Palestinian feminist politician from Nazareth and a longtime member of the Communist Party of Israel, active in the Hadash political alliance. In 1992 she co-founded Women Against Violence, an organization that challenged gender-based violence and worked for the rights of Palestinian women. She later edited the Arabic-language communist newspaper Al-Ittihad and became the first woman to serve on the High Follow-Up Committee for Arab Citizens of Israel. Her public work connects class politics, Palestinian equality, and women’s rights.",
+    "source": "https://maki.org.il/en/?p=4095",
+    "politicalTradition": "Communist / Palestinian left"
+  },
+  {
+    "name": "Aisha Odeh",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1944–",
+    "role": "Writer and Palestinian political activist",
+    "bio": "Aisha Odeh is a Palestinian writer whose memoirs describe her political activism, imprisonment, and the personal cost of the Israeli-Palestinian conflict. Her books, including Ahlam bil-Hurriya (Dreams of Freedom), give a first-person account of detention and the experiences of Palestinian women. Through writing and public testimony, she has helped preserve women’s voices in the history of Palestinian political struggle. Her story should be read as a personal account as well as part of a wider contested history.",
+    "source": "https://www.palestine-studies.org/en",
+    "politicalTradition": "Palestinian left / national movement"
+  },
+  {
+    "name": "Samia Halaby",
+    "category": "Arts",
+    "origin": "Palestine / United States",
+    "years": "1936–",
+    "role": "Abstract artist and art educator",
+    "bio": "Samia Halaby is a Palestinian-American artist, educator, and writer known for geometric abstraction, dynamic color, and experiments with computer-generated art. Born in Jerusalem, she became an influential teacher and a prominent voice in discussions of modern art and Palestinian cultural identity. Her work has often engaged questions of history, displacement, and political solidarity, while her long career has helped widen recognition of Arab and Palestinian modernist art. She has also supported cultural and educational initiatives for Palestinians.",
+    "source": "https://www.samiahalaby.com/",
+    "politicalTradition": "Progressive / Palestinian solidarity"
+  },
+  {
+    "name": "Rima Tarazi",
+    "category": "Arts",
+    "origin": "Palestine",
+    "years": "1932–",
+    "role": "Musician, educator and cultural organizer",
+    "bio": "Rima Tarazi is a Palestinian musician and cultural organizer whose work has helped sustain Palestinian choral and musical life. She has been associated with the Edward Said National Conservatory of Music and with efforts to make music education accessible to young Palestinians. Through teaching, performance, and institution-building, she has supported cultural continuity across generations and treated music as an important part of community life. Her contribution is less about celebrity than the patient work of building cultural spaces.",
+    "source": "https://ncm.birzeit.edu/",
+    "politicalTradition": "Palestinian cultural activism"
+  },
+  {
+    "name": "Fatima Bernawi",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1939–2021",
+    "role": "Palestinian activist and public-service pioneer",
+    "bio": "Fatima Bernawi was a Palestinian woman from Jerusalem who became known for her involvement in the Palestinian national movement in the 1960s. She was among the earliest Palestinian women detained by Israel after 1967 and later became a senior figure in Palestinian security and public service after her release. Her life reflects the emergence of women into highly visible roles in a movement that was often represented publicly by men. Accounts of her activities sit within the broader and contested history of Palestinian resistance.",
+    "source": "https://www.palquest.org/en",
+    "politicalTradition": "Palestinian national movement"
+  },
+  {
+    "name": "Intisar al-Wazir",
+    "category": "Leadership",
+    "origin": "Palestine",
+    "years": "1941–",
+    "role": "Political organizer and former minister",
+    "bio": "Intisar al-Wazir, widely known as Umm Jihad, is a Palestinian political organizer who became involved in the national movement while still young. She was among the early women in Fatah and later held public office in the Palestinian Authority, including responsibility for social affairs. Her work has included organizing women, supporting families affected by conflict, and advocating a public role for women in Palestinian political life. Her career spans the transition from underground national organizing to formal institutions.",
+    "source": "https://www.palquest.org/en",
+    "politicalTradition": "Palestinian national movement"
+  },
+  {
+    "name": "Rafeef Ziadah",
+    "category": "Literature",
+    "origin": "Palestine / Canada",
+    "years": "1979–",
+    "role": "Poet, academic and human rights advocate",
+    "bio": "Rafeef Ziadah is a Palestinian poet and academic whose spoken-word performances explore displacement, racism, borders, and the everyday realities of Palestinians living under occupation and in diaspora. Her work combines political analysis with personal and family memory, bringing poetry into public conversations about human rights. She has also researched migration and labor, linking the Palestinian experience with wider questions of racial justice and global inequality. Her performances have introduced many audiences to contemporary Palestinian political poetry.",
+    "source": "https://www.rafeefziadah.net/",
+    "politicalTradition": "Left / Palestinian solidarity"
+  },
+  {
+    "name": "Suheir Hammad",
+    "category": "Literature",
+    "origin": "Palestine / United States",
+    "years": "1973–",
+    "role": "Poet, performer and playwright",
+    "bio": "Suheir Hammad is a Palestinian-American poet, performer, and playwright whose writing explores identity, migration, gender, war, and belonging. Raised in Brooklyn by Palestinian parents, she brings together the language of the city, family histories, and the politics of the Middle East. Her performances and books have helped make space for Arab-American women’s voices in contemporary poetry and spoken-word culture. She often connects intimate experiences with broader struggles against racism and exclusion.",
+    "source": "https://www.suheirhammad.com/",
+    "politicalTradition": "Progressive / Palestinian solidarity"
+  },
+  {
+    "name": "Muna El-Kurd",
+    "category": "Resistance & Rights",
+    "origin": "Palestine",
+    "years": "1998–",
+    "role": "Journalist and community advocate",
+    "bio": "Muna El-Kurd is a Palestinian journalist and community advocate from the Sheikh Jarrah neighborhood of East Jerusalem. She became internationally known for reporting on the threatened displacement of Palestinian families, using social media and interviews to bring residents’ accounts to a global audience. Her work highlights how housing, land, and legal disputes affect ordinary families, especially women and children. She represents a younger generation of Palestinian storytellers documenting events from within their own communities.",
+    "source": "https://www.un.org/unispal/",
+    "politicalTradition": "Palestinian rights advocacy"
+  },
+  {
+    "name": "Hala Alyan",
+    "category": "Literature",
+    "origin": "Palestine / United States",
+    "years": "1986–",
+    "role": "Novelist and clinical psychologist",
+    "bio": "Hala Alyan is a Palestinian-American novelist and poet whose writing follows families shaped by exile, migration, and inherited memory. Her novel Salt Houses traces several generations of a Palestinian family across the Middle East and beyond, showing how political upheaval shapes private lives. Alongside her literary career, she works as a clinical psychologist. Her work gives readers a human-scale view of displacement, identity, and the meaning of home across generations.",
+    "source": "https://www.halaalyan.com/",
+    "politicalTradition": "Palestinian diaspora literature"
+  },
+  {
+    "name": "Anahita Ratebzad",
+    "category": "Left & Socialist History",
+    "origin": "Afghanistan",
+    "years": "1931–2014",
+    "role": "Marxist politician, physician and women’s organizer",
+    "bio": "Anahita Ratebzad was an Afghan physician and leading member of the People’s Democratic Party of Afghanistan (PDPA), associated with its Parcham faction. She helped establish the Democratic Organization of Afghan Women and was one of the first women elected to the Afghan parliament in 1965. After the 1978 Saur Revolution, she held senior government roles, including Minister of Education, and served in the PDPA leadership. Her political legacy is complex: she promoted women’s public participation and state-led reforms, while her career was tied to a deeply contested government and the Soviet-Afghan war.",
+    "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/ratebzad-anahita-1931",
+    "politicalTradition": "Marxist / PDPA Parcham"
+  },
+  {
+    "name": "Masuma Esmati-Wardak",
+    "category": "Left & Socialist History",
+    "origin": "Afghanistan",
+    "years": "1930s–",
+    "role": "Educator, parliamentarian and women’s rights advocate",
+    "bio": "Masuma Esmati-Wardak was one of the first women elected to Afghanistan’s parliament in 1965. An educator by profession, she became known for her work on women’s education and later served as Minister of Education during the 1990s. Her career crossed very different political periods in Afghanistan, and she worked within state institutions at a time when women’s access to education and public office was sharply contested. She is an important figure in the history of Afghan women’s early parliamentary representation.",
+    "source": "https://www.refworld.org/sites/default/files/legacy-pdf/en/2012-3/4f5f04172.pdf",
+    "politicalTradition": "Reformist / state women’s movement"
+  },
+  {
+    "name": "Roqia Abubakr",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "20th century",
+    "role": "Educator and early woman parliamentarian",
+    "bio": "Roqia Abubakr was among the first four women elected to Afghanistan’s parliament in 1965. She was one of the country’s early women high-school graduates and helped establish the Women’s Welfare Association in 1946. Her public work came before the later revolutionary and republic-era women’s movements, when very few Afghan women had access to political institutions. Her career marks an important early chapter in women’s education, civic organization, and parliamentary participation.",
+    "source": "https://www.refworld.org/sites/default/files/legacy-pdf/en/2012-3/4f5f04172.pdf",
+    "politicalTradition": "Women’s civic reform movement"
+  },
+  {
+    "name": "Khadija Ahrari",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "20th century",
+    "role": "Physician and early woman parliamentarian",
+    "bio": "Khadija Ahrari was one of the first Afghan women elected to parliament in 1965, representing Herat. Her election was a milestone in a country where women’s participation in formal politics was still rare. She belonged to an early generation of educated Afghan women who entered public life through professional work and political service. Her place in the first group of women MPs is documented in histories of Afghanistan’s changing political landscape in the 1960s.",
+    "source": "https://www.refworld.org/sites/default/files/legacy-pdf/en/2012-3/4f5f04172.pdf",
+    "politicalTradition": "Women’s civic reform movement"
+  },
+  {
+    "name": "Kubra Noorzai",
+    "category": "Resistance & Rights",
+    "origin": "Afghanistan",
+    "years": "1932–1986",
+    "role": "Educator, minister and women’s rights pioneer",
+    "bio": "Kubra Noorzai was an Afghan educator and public official who became one of the first women to serve as a cabinet minister in Afghanistan. She worked in education and social affairs and advocated greater opportunities for girls and women. Her public career developed during a period of gradual social reform in Kabul, when women were beginning to enter universities, professions, and government. She is remembered as a pioneer of women’s participation in Afghan public institutions.",
+    "source": "https://www.refworld.org/sites/default/files/legacy-pdf/en/2012-3/4f5f04172.pdf",
+    "politicalTradition": "Progressive women’s reform"
+  },
+  {
+    "name": "Naziha al-Dulaimi",
+    "category": "Left & Socialist History",
+    "origin": "Iraq",
+    "years": "1923–2007",
+    "role": "Communist physician and women’s rights pioneer",
+    "bio": "Naziha al-Dulaimi was an Iraqi physician, feminist, and leading member of the Iraqi Communist Party. She helped found the League for the Defence of Iraqi Women in 1952, an organization that campaigned for legal equality and social reform. In 1959 she became minister of municipalities, widely recognized as the first woman cabinet minister in the modern Arab world. Her political work linked public health, women’s rights, and a broader communist vision of social transformation.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist"
+  },
+  {
+    "name": "Vilma Espín",
+    "category": "Left & Socialist History",
+    "origin": "Cuba",
+    "years": "1930–2007",
+    "role": "Revolutionary organizer and women’s federation leader",
+    "bio": "Vilma Espín was a Cuban engineer and revolutionary who joined the struggle against the Batista dictatorship and later became a central figure in the Cuban government. She founded and led the Federation of Cuban Women, which organized campaigns around literacy, childcare, employment, and women’s participation in public life. Her work helped shape state policy on gender equality in revolutionary Cuba. Her legacy is closely tied to the Cuban Revolution and remains debated alongside the political system she helped build.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist / Cuban Revolution"
+  },
+  {
+    "name": "Haydée Santamaría",
+    "category": "Left & Socialist History",
+    "origin": "Cuba",
+    "years": "1922–1980",
+    "role": "Revolutionary and cultural institution founder",
+    "bio": "Haydée Santamaría was a Cuban revolutionary who took part in the movement against Fulgencio Batista and became one of the best-known women in the Cuban Revolution. After 1959 she founded Casa de las Américas, a major cultural institution that promoted literature, music, and intellectual exchange across Latin America and the Caribbean. She helped create a platform for writers and artists whose work challenged colonialism and authoritarianism. Her life connected political organizing with the building of cultural institutions.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist / Cuban Revolution"
+  },
+  {
+    "name": "Celia Sánchez",
+    "category": "Left & Socialist History",
+    "origin": "Cuba",
+    "years": "1920–1980",
+    "role": "Revolutionary organizer and public servant",
+    "bio": "Celia Sánchez was a Cuban revolutionary organizer who supported the movement against Batista and became a close collaborator of Fidel Castro after the revolution. She helped coordinate logistics and communication for the insurgency and later worked in government, archives, and cultural preservation. Often remembered for her organizational skill rather than public speeches, she played a significant role in shaping the institutions and memory of revolutionary Cuba. Her story illustrates the often-uncredited labor of women in political movements.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist / Cuban Revolution"
+  },
+  {
+    "name": "Dolores Ibárruri",
+    "category": "Left & Socialist History",
+    "origin": "Spain",
+    "years": "1895–1989",
+    "role": "Communist leader and anti-fascist speaker",
+    "bio": "Dolores Ibárruri, known as La Pasionaria, was a Spanish communist politician and one of the most recognizable voices of the Republican resistance during the Spanish Civil War. She became a leading figure in the Communist Party of Spain and served as a deputy in parliament. Forced into exile after the victory of Franco’s forces, she continued political work from abroad and returned to Spain after the dictatorship. Her speeches and writing made her an international symbol of anti-fascism, although her political legacy remains part of wider debates about the war and the communist movement.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist / anti-fascist"
+  },
+  {
+    "name": "Fanny Edelman",
+    "category": "Left & Socialist History",
+    "origin": "Argentina",
+    "years": "1911–2011",
+    "role": "Communist organizer and international women’s movement leader",
+    "bio": "Fanny Edelman was an Argentine communist activist who became involved in anti-fascist organizing and solidarity work during the Spanish Civil War. She later held leadership roles in the Communist Party of Argentina and the Women’s International Democratic Federation. Her decades of organizing connected campaigns for women’s equality with anti-imperialist and labor movements across borders. She is an important figure in the international history of communist women’s activism.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist"
+  },
+  {
+    "name": "Nadezhda Krupskaya",
+    "category": "Left & Socialist History",
+    "origin": "Russia / Soviet Union",
+    "years": "1869–1939",
+    "role": "Marxist educator and political organizer",
+    "bio": "Nadezhda Krupskaya was a Russian Marxist revolutionary, educator, and political organizer. She worked in underground revolutionary networks before 1917 and later held senior roles in Soviet education, promoting libraries, literacy, and public learning. Her work helped shape early Soviet educational policy, including efforts to make books and schooling more accessible to workers and rural communities. Her legacy is inseparable from the Bolshevik state and the political repression of the period, but her contribution to mass education remains historically significant.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Marxist / Bolshevik"
+  },
+  {
+    "name": "Inessa Armand",
+    "category": "Left & Socialist History",
+    "origin": "France / Russia",
+    "years": "1874–1920",
+    "role": "Socialist revolutionary and women’s rights organizer",
+    "bio": "Inessa Armand was a French-born Russian revolutionary who became an important organizer in the Bolshevik movement. She worked in exile, edited political publications, and helped organize women workers. After the 1917 Revolution she led the Zhenotdel, the Communist Party’s women’s department, which campaigned for women’s literacy, legal equality, and access to public life. Her work was part of an early effort to make women’s emancipation a central issue in revolutionary politics.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Marxist / Bolshevik"
+  },
+  {
+    "name": "Helen Crawfurd",
+    "category": "Left & Socialist History",
+    "origin": "Scotland",
+    "years": "1877–1954",
+    "role": "Suffragette, socialist and communist organizer",
+    "bio": "Helen Crawfurd was a Scottish suffragette and political organizer whose activism moved from campaigns for women’s voting rights into socialist and communist politics. She took part in working-class organizing, opposed the First World War, and became active in the Communist Party of Great Britain. She also worked internationally through women’s peace and anti-fascist movements. Her life demonstrates how the struggle for the vote connected with campaigns over wages, war, and class inequality.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist / socialist"
+  },
+  {
+    "name": "Teresa Noce",
+    "category": "Left & Socialist History",
+    "origin": "Italy",
+    "years": "1900–1980",
+    "role": "Communist partisan and labor organizer",
+    "bio": "Teresa Noce was an Italian communist, trade unionist, journalist, and anti-fascist partisan. She opposed Mussolini’s dictatorship, spent years in exile, and took part in the resistance during the Second World War. After liberation she was elected to the Constituent Assembly and helped shape Italy’s postwar labor protections, including maternity rights. Her career linked underground resistance with parliamentary work and the organization of working women.",
+    "source": "https://link.springer.com/book/10.1007/978-3-031-13127-1",
+    "politicalTradition": "Communist / anti-fascist"
+  },
+  {
+    "name": "Arlette Laguiller",
+    "category": "Left & Socialist History",
+    "origin": "France",
+    "years": "1940–",
+    "role": "Trotskyist politician and labor activist",
+    "bio": "Arlette Laguiller is a French political activist best known as the longtime spokesperson and presidential candidate of Lutte Ouvrière. A bank employee by profession, she became active in trade-union and revolutionary socialist organizing and was the first woman to run for president of France. Her campaigns focused on workers’ rights, public services, and the political representation of working people. She brought a distinctive working-class voice to French electoral politics for several decades.",
+    "source": "https://www.britannica.com/",
+    "politicalTradition": "Trotskyist / revolutionary socialist"
+  },
+  {
+    "name": "Nadezhda Suslova",
+    "category": "Science",
+    "origin": "Russia",
+    "years": "1843–1918",
+    "role": "Physician and social reformer",
+    "bio": "Nadezhda Suslova was a Russian physician and one of the first women in Europe to earn a medical degree. She studied in Switzerland after Russian universities barred women from medical education and later practiced medicine in Russia. Her achievement helped open professional paths for women in science and medicine, and she supported wider access to education. Although not primarily known as a party activist, her work challenged the social restrictions that kept women out of public professions.",
+    "source": "https://www.britannica.com/",
+    "politicalTradition": "Women’s education and social reform"
   }
 ];

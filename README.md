@@ -1,23 +1,15 @@
-# HerStory — Women Who Changed the World
+# HerStory — Women Who Shaped Our World
 
-A responsive GitHub Pages website with **208 concise biographies**, search, category and country filters, public portrait lookups, and a separate full biography page for every woman. The collection includes Palestinian and Afghan women, including Meena Keshwar Kamal, alongside women from around the world.
+A responsive website featuring 217 biographies, including a stronger collection of Palestinian women, Afghan women, and women in socialist, communist, anti-colonial, and labor movements. Cards show portrait photographs on the collection page when Wikipedia has a usable public image; clicking opens a separate biography page. Search, filters, and mobile layouts are included.
 
-## Upload to GitHub Pages
+## Replace the files on GitHub Pages
 1. Extract this ZIP.
-2. Upload **all seven files** directly into the root of your GitHub repository, replacing older files when prompted.
-3. Commit the changes to the branch configured in **Settings → Pages** (commonly `main`, folder `/(root)`).
-4. Wait for GitHub Pages to deploy, then hard-refresh the site with `Ctrl + Shift + R`.
-
-## Files
-- `index.html` — collection home page
-- `styles.css` — responsive home-page design
-- `script.js` — search, filters, cards, and portrait loading
-- `women.js` — all 208 biography records
-- `profile.html` — separate biography page template
-- `profile.css` — biography page styling
-- `profile.js` — loads the selected biography and portrait
+2. Upload all eight files directly into the root of the GitHub repository (not inside another folder).
+3. Replace the existing files with the same names and commit to the branch/folder configured in Settings → Pages.
+4. Wait for the Pages deployment, then hard refresh with Ctrl+Shift+R.
 
 ## Portraits
-Portraits are looked up from Wikipedia's public API as cards enter the screen. If a suitable public portrait is not available, the card displays its initials as a fallback. The portrait source is linked on each biography page. An internet connection is needed for portraits and web fonts.
+The cards request Wikipedia page-summary thumbnails as they approach the visible area, before the card is clicked. A decorative initials fallback remains only if no public portrait is available or the visitor is offline.
 
-Every story card links to `profile.html?name=...`, so selecting a woman opens her own biography page rather than a pop-up.
+## Biographies
+New historical profiles include source links where a relevant source was available. Political labels distinguish communist, Marxist, socialist, and broader Palestinian national or feminist movements rather than treating them as interchangeable.
